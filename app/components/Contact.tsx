@@ -7,8 +7,8 @@ export default function Contact() {
         Contact
       </h2>
       <p className="mt-6 max-w-xl leading-relaxed text-zinc-600">
-        I’m open to full-time roles and freelance work focused on backend
-        systems, scalable APIs, and real-time services.
+        I’m open to backend and full-stack engineering roles, as well as
+        freelance work involving APIs, databases, and applied AI.
       </p>
       <a
         href={`mailto:${profile.email}`}

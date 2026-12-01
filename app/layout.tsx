@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Fathiu Azeez — Backend Engineer & Full-Stack Developer",
   description:
-    "Backend Engineer experienced in production systems, scalable APIs, database infrastructure, real-time services, and AI-powered applications. Python, FastAPI, Node.js, PostgreSQL, MongoDB.",
+    "Backend engineer working with Python, FastAPI, Django REST Framework, PostgreSQL, Redis, and Next.js. Projects include an AI API cost gateway and a movie discovery API.",
 };
 
 export default function RootLayout({

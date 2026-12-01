@@ -24,80 +24,55 @@ export type SkillCategory = {
 
 export const profile = {
   name: "Fathiu Azeez",
-  title: "Backend Engineer · Full-Stack",
+  title: "Backend Engineer · Full-Stack Developer",
   tagline:
-    "I build production systems, scalable APIs, and real-time services.",
+    "I build APIs, database-backed services, and practical AI-enabled applications.",
   email: "fathiuabdulazeez@gmail.com",
   github: "https://github.com/AbdulazeezFathiu",
   location: "Remote",
 };
 
 export const bio = [
-  "Backend Engineer experienced in building production systems, scalable APIs, database infrastructure, real-time services, and AI-powered applications.",
-  "Strong in Python, FastAPI, PostgreSQL, Celery, Redis, and MongoDB, with experience designing asynchronous and event-driven systems.",
-  "Built software spanning quantitative trading, AI infrastructure, B2B automation, and intelligent agent systems.",
+  "I work primarily with Python, FastAPI, Django, PostgreSQL, and Redis. My focus is backend engineering: building APIs, working with data, and making services dependable.",
+  "Recent work includes an AI API cost gateway with request accounting and budget controls, and a movie discovery API with search, authentication, recommendations, and NLP components.",
+  "I also build full-stack interfaces when a project needs them, using TypeScript, React, and Next.js.",
 ];
 
 export const skills: SkillCategory[] = [
   {
     category: "Backend",
-    skills: ["Python", "FastAPI", "Node.js", "REST APIs", "Celery", "Redis"],
+    skills: ["Python", "FastAPI", "Django REST Framework", "REST APIs", "Node.js", "Celery", "Redis"],
   },
   {
     category: "Databases",
-    skills: ["PostgreSQL", "MongoDB", "MySQL"],
-  },
-  {
-    category: "Languages",
-    skills: ["Python", "TypeScript", "C#", "C/C++", "Java"],
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "SQLAlchemy", "Alembic"],
   },
   {
     category: "Frontend",
-    skills: ["React", "Next.js"],
+    skills: ["TypeScript", "JavaScript", "Next.js", "React"],
   },
   {
-    category: "Core",
-    skills: [
-      "API Development",
-      "Database Design",
-      "Real-Time Systems",
-      "Event-Driven Architecture",
-      "Asynchronous Processing",
-    ],
+    category: "Tools & Practices",
+    skills: ["Git", "GitHub", "Docker basics", "API authentication", "JWT", "pytest", "Vercel", "Render"],
   },
 ];
 
 export const experience: ExperienceItem[] = [
   {
-    role: "Software Engineer",
-    company: "Neuron HQ",
-    period: "2024–2025",
-    location: "Remote",
-    highlights: [
-      "Developed backend and full-stack applications using Python, TypeScript, and modern web technologies.",
-      "Built real-time systems for tracking, analytics, and operational monitoring.",
-      "Developed event-driven services and low-latency APIs for responsive applications.",
-      "Designed database integrations and backend services supporting production applications.",
-    ],
-  },
-  {
     role: "Assistant Database Administrator",
     company: "Lens Polytechnic",
-    period: "2025–2026",
+    period: "2025–Present",
     highlights: [
-      "Administered and optimized organizational databases within the Management Information System department.",
-      "Managed database backups, access control, troubleshooting, and performance monitoring.",
-      "Maintained secure, reliable, and highly available information systems.",
+      "Supported database operations for the Management Information System (MIS), including backups, access control, and troubleshooting.",
+      "Assisted with database monitoring, maintenance, and information-system reliability.",
     ],
   },
   {
     role: "Freelance Software Engineer",
     company: "Remote",
-    period: "2023–2025",
-    location: "Remote",
+    period: "2023–Present",
     highlights: [
-      "Built full-stack web applications, backend APIs, and database-driven systems for clients.",
-      "Developed real-time tracking and analytics solutions using event-driven services and low-latency APIs.",
+      "Built full-stack applications, backend APIs, and database-backed features for client projects.",
       "Worked with Python, Node.js, TypeScript, PostgreSQL, and MongoDB.",
     ],
   },
@@ -105,29 +80,39 @@ export const experience: ExperienceItem[] = [
 
 export const projects: Project[] = [
   {
-    name: "Ayo",
+    name: "AI API Cost Gateway",
     description:
-      "Production quantitative trading system with walk-forward validation and integrity and custody controls.",
-    tech: ["Python"],
-    status: "Production",
+      "A mock-provider API gateway with project API keys, Redis rate limiting, budget reservations, response caching, and request-usage logs. Includes a Next.js playground with token estimates and a separate public-demo rate limiter. Deployed with Vercel, Render, and Neon PostgreSQL.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "Redis", "Next.js", "TypeScript"],
+    status: "Live mock demo",
+    links: {
+      demo: "https://ai-api-cost-gateway-ap9r.vercel.app/",
+    },
   },
   {
-    name: "Medula",
+    name: "Movie Discovery & Recommendation API",
     description:
-      "AI-driven invoice collections platform with automated outreach, escalation, and background job processing.",
+      "A Django REST API for movie discovery with search, filters, sorting, pagination, JWT authentication, reviews, watchlists, and watched-movie tracking. Integrates TMDB metadata and includes recommendation and sentence-embedding-based semantic search components under continued testing.",
+    tech: ["Python", "Django REST Framework", "PostgreSQL", "JWT", "TMDB", "NLP"],
+    status: "In development",
+  },
+  {
+    name: "Ayo — Quantitative Trading System",
+    description:
+      "Quantitative trading system with walk-forward validation and integrity and custody controls.",
+    tech: ["Python"],
+  },
+  {
+    name: "Medula — B2B AI Platform",
+    description:
+      "Invoice-collection workflows with automated outreach, escalation, and background processing.",
     tech: ["Python", "FastAPI", "Celery", "React"],
   },
   {
-    name: "Cortex",
+    name: "Cortex — AI Agent Memory Server",
     description:
-      "MCP-based memory server that extracts, ranks, and manages durable information for AI agents. Implements similarity-based recall and salience-scaled memory decay.",
+      "MCP-based memory service for extracting, ranking, and recalling information for AI agents.",
     tech: ["Python", "FastAPI", "MCP"],
-  },
-  {
-    name: "Atom",
-    description:
-      "Backend infrastructure for self-hosted AI models, multi-tenant workspaces, and agents deployed to customer hardware.",
-    tech: ["Python", "FastAPI", "Celery", "PyTorch"],
   },
 ];
 

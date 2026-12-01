@@ -12,7 +12,7 @@ export default function Projects() {
             key={project.name}
             className="border border-zinc-200 p-5 transition-colors hover:border-zinc-400"
           >
-            <div className="flex items-baseline justify-between gap-4">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
               <h3 className="text-base font-medium text-zinc-900">
                 {project.name}
               </h3>
@@ -35,6 +35,30 @@ export default function Projects() {
                 </span>
               ))}
             </div>
+            {project.links && (project.links.demo || project.links.source) && (
+              <div className="mt-4 flex flex-wrap gap-5 text-sm">
+                {project.links.demo && (
+                  <a
+                    href={project.links.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-zinc-900"
+                  >
+                    Live demo ↗
+                  </a>
+                )}
+                {project.links.source && (
+                  <a
+                    href={project.links.source}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-medium text-zinc-900 underline decoration-zinc-300 underline-offset-4 transition-colors hover:decoration-zinc-900"
+                  >
+                    Source code ↗
+                  </a>
+                )}
+              </div>
+            )}
           </article>
         ))}
       </div>
